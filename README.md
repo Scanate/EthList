@@ -145,6 +145,7 @@ Contributors: Kingsong Chen (Scanate), Robert Hackett (Fortune Magazine), Jorge 
 - [ ] [Cold Storage for Dummies
 ](https://www.reddit.com/r/ethereum/comments/55k8w2/cold_storage_for_dummies_does_a_simple_guide_exist/
 )
+- [ ] [How to read a smart-contract audit report](https://defi-due-diligence.com/blog/how-to-read-a-smart-contract-audit-report/)
 
 ## Ecosystem
 
